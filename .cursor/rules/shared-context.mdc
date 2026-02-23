@@ -1,0 +1,31 @@
+---
+description: Rules for using the shared-context MCP server
+globs:
+alwaysApply: true
+---
+
+# Shared Context MCP Integration
+
+## Before generating code or debugging
+- Use `retrieve_work_context` to search for relevant past context before starting any task.
+- Example: if fixing a bug in auth, search "authentication issues" to see if someone already solved it.
+
+## After completing a task
+- Use `store_work_context` to save what you learned — especially:
+  - Bug fixes (what caused it, how it was fixed)
+  - Architectural decisions (why a certain approach was chosen)
+  - Debugging insights (non-obvious gotchas)
+  - Implementation patterns (reusable approaches)
+- Include relevant file paths in the `files` parameter.
+- Use descriptive tags for categorization.
+
+## Before committing code
+- Use `store_work_context` to document the changes being committed:
+  - `author`: the developer's name
+  - `summary`: what was changed and why
+  - `details`: technical details, gotchas, or decisions made
+  - `tags`: relevant categories (e.g., "bugfix", "feature", "refactor")
+  - `files`: files that were modified
+
+## Periodically
+- Use `recent_changes` to check what the team has been working on when starting a new session.

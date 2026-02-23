@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/on-session-end.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "shared-context": {
+      "url": "http://localhost:8080/mcp",
+      "headers": {
+        "Authorization": "Bearer mcp-shared-context-secret-key"
+      }
+    }
+  }
+}
